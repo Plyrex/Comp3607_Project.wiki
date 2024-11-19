@@ -1,12 +1,16 @@
 # **Introduction**
 ## **Team Members**
 Zidane Timothy - 816034823
+
 Jonathan Swamber - 816035483
+ 
 Maia Neptune -  816030520
+
 April Edwards - 816033139
+
 Saeed Khan - 816035385
 
-Project Scope and Purpose
+## **Project Scope and Purpose**
 This project aims to simplify the process of marking students’ Object Oriented Programming I assignments. Our team has designed and developed an Automated Judge System to provide corrective feedback to the students. The key objectives of the project include:
 * Accepting student submissions as zipped files.
 * Unzipping and evaluating Java files to determine correctness of student submissions.
