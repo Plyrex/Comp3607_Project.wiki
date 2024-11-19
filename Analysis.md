@@ -21,6 +21,6 @@ Type: Primary
 Description:
 A student enrolled in Object Oriented Programming I uploads their Assignment 1 as a zipped file, consisting of Java program files. The Automated Judge System (AJS) then unzips the files and evaluates them based on method behaviour and functionality, naming conventions, and implementation of expected relationships, including inheritance hierarchies and abstractions. Afterwards, a detailed PDF report is generated which displays a summary of the test results along with corrective feedback on failed test cases. The AJS calculates an overall score for the assignment based on a predefined grading rubric, and stores the report in the same directory as the original submission paired with the student’s ID.
 
-# **Target Students**
+## **Target Students**
 Students that are enrolled in the Object Oriented Programming I course are the target students of the Automated Judge System.
 
