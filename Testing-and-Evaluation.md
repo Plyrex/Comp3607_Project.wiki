@@ -45,8 +45,11 @@ https://youtu.be/pH6YCLN4d0k?si=tFUTfMNQu5DVhZc3
 
 # **Contributions**
 Developers - Jonathan & Zidane
+
 Testers - Jonathan and Maia
+
 PDF Generation - Saeed
+
 Complete Documentation - April
 
 # **Proof**
