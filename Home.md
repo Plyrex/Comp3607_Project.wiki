@@ -19,3 +19,5 @@ This project aims to simplify the process of marking students’ Object Oriented
 * Implementing three design patterns which adhere to SOLID principles.
 * Package the project as a Maven project.
 
+## **Java Documentation File**
+[reports.zip](https://github.com/user-attachments/files/17823119/reports.zip)
