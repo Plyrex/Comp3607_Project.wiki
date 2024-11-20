@@ -36,3 +36,19 @@ The test suite could not be implemented before the project’s submission deadli
     `// This class serves as a holder for the test classes.`
 
 `}`
+
+
+# **Demo Video**
+
+https://youtu.be/pH6YCLN4d0k?si=tFUTfMNQu5DVhZc3
+
+
+# **Contributions**
+Developers - Jonathan & Zidane
+Testers - Jonathan and Maia
+PDF Generation - Saeed
+Complete Documentation - April
+
+# **Proof**
+
+[Group 8.pdf](https://github.com/user-attachments/files/17824537/Group.8.pdf)
